@@ -15,7 +15,9 @@ Aplicație Java de consolă care calculează media ponderată (după credite).
 - Main.java - citirea datelor de la tastatură
 
 ## Rulare
+```
 javac *.java
 java Main
+```
 
 Versiune Java: 25 (Temurin)
